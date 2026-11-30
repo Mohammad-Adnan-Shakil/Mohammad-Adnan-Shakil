@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Production voice-AI pipeline: HubSpot to API Gateway to Lambda to ElevenLabs to DynamoDB to EventBridge, syncing back to HubSpot CRM">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#14221f"/>
+    </linearGradient>
+    <filter id="g2" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="wire" d="M95 85 H1105"/>
+    <path id="back" d="M1105 110 C 1105 165, 1070 165, 1000 165 H200 C 130 165, 95 165, 95 110"/>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .node rect { fill: #0d1117; stroke: #2a4a4a; stroke-width: 1.5; }
+      .node text { fill: #c9d1d9; font-size: 13px; }
+      .node .sub { fill: #6e7681; font-size: 10px; }
+      .on { animation: on 0.6s ease-out forwards; opacity: 0; }
+      @keyframes on { to { opacity: 1; } }
+      .n1 { animation-delay: 0.1s; } .n2 { animation-delay: 0.3s; } .n3 { animation-delay: 0.5s; }
+      .n4 { animation-delay: 0.7s; } .n5 { animation-delay: 0.9s; } .n6 { animation-delay: 1.1s; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="190" rx="16" fill="url(#bg2)"/>
+  <text x="28" y="30" class="mono" font-size="12" fill="#7ABFBF" letter-spacing="2">PRODUCTION · VOICE-AI PIPELINE · SHIPPED IN 3 WEEKS</text>
+
+  <use href="#wire" xlink:href="#wire" stroke="#2a4a4a" stroke-width="2" fill="none"/>
+  <use href="#back" xlink:href="#back" stroke="#2a4a4a" stroke-width="2" stroke-dasharray="4 6" fill="none"/>
+
+  <g class="mono">
+    <g class="node on n1"><rect x="35" y="60" width="120" height="50" rx="8"/><text x="95" y="82" text-anchor="middle">HubSpot</text><text x="95" y="98" text-anchor="middle" class="sub">trigger</text></g>
+    <g class="node on n2"><rect x="225" y="60" width="140" height="50" rx="8"/><text x="295" y="82" text-anchor="middle">API Gateway</text><text x="295" y="98" text-anchor="middle" class="sub">ingress</text></g>
+    <g class="node on n3"><rect x="435" y="60" width="140" height="50" rx="8" style="stroke:#E8956D"/><text x="505" y="82" text-anchor="middle">AWS Lambda ×3</text><text x="505" y="98" text-anchor="middle" class="sub">orchestration</text></g>
+    <g class="node on n4"><rect x="645" y="60" width="140" height="50" rx="8"/><text x="715" y="82" text-anchor="middle">ElevenLabs</text><text x="715" y="98" text-anchor="middle" class="sub">voice agent</text></g>
+    <g class="node on n5"><rect x="855" y="60" width="120" height="50" rx="8"/><text x="915" y="82" text-anchor="middle">DynamoDB</text><text x="915" y="98" text-anchor="middle" class="sub">call state</text></g>
+    <g class="node on n6"><rect x="1035" y="60" width="140" height="50" rx="8"/><text x="1105" y="82" text-anchor="middle">EventBridge</text><text x="1105" y="98" text-anchor="middle" class="sub">schedule · poll</text></g>
+    <text x="600" y="160" text-anchor="middle" font-size="11" fill="#6e7681">bi-directional CRM sync ↺</text>
+  </g>
+
+  <!-- packets -->
+  <circle r="4.5" fill="#E8956D" filter="url(#g2)"><animateMotion dur="3.2s" begin="1.3s" repeatCount="indefinite"><mpath href="#wire" xlink:href="#wire"/></animateMotion></circle>
+  <circle r="4.5" fill="#7ABFBF" filter="url(#g2)"><animateMotion dur="3.2s" begin="2.4s" repeatCount="indefinite"><mpath href="#wire" xlink:href="#wire"/></animateMotion></circle>
+  <circle r="4.5" fill="#E8956D" filter="url(#g2)"><animateMotion dur="3.2s" begin="3.5s" repeatCount="indefinite"><mpath href="#wire" xlink:href="#wire"/></animateMotion></circle>
+  <circle r="3.5" fill="#a371f7" filter="url(#g2)"><animateMotion dur="4.5s" begin="2s" repeatCount="indefinite"><mpath href="#back" xlink:href="#back"/></animateMotion></circle>
+</svg>
