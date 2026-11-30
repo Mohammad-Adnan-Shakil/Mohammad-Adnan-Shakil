@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.gif" width="100%" alt="Rotating ASCII neural network running a forward pass, next to a terminal: whoami — Mohammad Adnan Shakil, backend + ML engineer"/>
+<img src="./hero.gif" width="100%" alt="Rotating ASCII neural network running a forward pass, next to a terminal: whoami — Mohammad Adnan Shakil, backend + ML engineer"/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-1a1a1a?style=for-the-badge&logo=vercel&logoColor=E8956D)](https://portfolio-p2jh.vercel.app)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1a1a?style=for-the-badge&logo=linkedin&logoColor=7ABFBF)](https://linkedin.com/in/mohammadadnanshakil)&nbsp;
@@ -27,7 +27,7 @@ Shipped a production AWS voice-AI pipeline during my internship. Merged PR into 
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./divider.svg" width="100%"/>
 
 ## <img src="https://img.shields.io/badge/01-Experience-E8956D?style=flat-square&labelColor=1a1a1a"/>
 
@@ -38,7 +38,7 @@ Shipped a production AWS voice-AI pipeline during my internship. Merged PR into 
 **Software Engineering Intern · Backend & AI Systems**<br/>
 <sub>Dyslexia Reading Tutor AI · Remote · Jun – Aug 2026</sub>
 
-<img src="./assets/pipeline.svg" width="100%" alt="HubSpot → API Gateway → AWS Lambda → ElevenLabs → DynamoDB → EventBridge → HubSpot CRM"/>
+<img src="./pipeline.svg" width="100%" alt="HubSpot → API Gateway → AWS Lambda → ElevenLabs → DynamoDB → EventBridge → HubSpot CRM"/>
 
 - Evaluated 3 voice-AI architectures on latency, cost and production-readiness; selected and shipped ElevenLabs
 - Found that HubSpot workflows can't drive a telephony vendor directly; built the middleware orchestration layer to bridge them
@@ -65,7 +65,7 @@ Shipped a production AWS voice-AI pipeline during my internship. Merged PR into 
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./divider.svg" width="100%"/>
 
 ## <img src="https://img.shields.io/badge/02-Featured_Projects-7ABFBF?style=flat-square&labelColor=1a1a1a"/>
 
@@ -153,7 +153,7 @@ The agent checks whether retrieved context is sufficient before answering and re
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./divider.svg" width="100%"/>
 
 ## <img src="https://img.shields.io/badge/03-Stack-E8956D?style=flat-square&labelColor=1a1a1a"/>
 
@@ -174,7 +174,7 @@ The agent checks whether retrieved context is sufficient before answering and re
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="./divider.svg" width="100%"/>
 
 ## <img src="https://img.shields.io/badge/04-Recognition-7ABFBF?style=flat-square&labelColor=1a1a1a"/>
 
