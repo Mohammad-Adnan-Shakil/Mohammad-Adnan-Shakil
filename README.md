@@ -1,95 +1,185 @@
 <div align="center">
 
-## Mohammad Adnan Shakil
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1a1a,100:2a4a4a&height=120&section=header&text=Mohammad%20Adnan%20Shakil&fontSize=34&fontColor=E8956D&fontAlignY=42&desc=Backend%20%C2%B7%20ML%20Engineering%20%C2%B7%20AI%20Systems&descSize=14&descAlignY=72&descFontColor=7ABFBF" width="100%"/>
 
-**Backend · ML Engineering · AI Systems**
+[![Portfolio](https://img.shields.io/badge/Portfolio-1a1a1a?style=for-the-badge&logo=vercel&logoColor=E8956D)](https://portfolio-p2jh.vercel.app)&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1a1a?style=for-the-badge&logo=linkedin&logoColor=7ABFBF)](https://linkedin.com/in/mohammadadnanshakil)&nbsp;
+[![Email](https://img.shields.io/badge/Email-1a1a1a?style=for-the-badge&logo=gmail&logoColor=E8956D)](mailto:muhammedadnanshakil456@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-1a1a1a?style=for-the-badge&labelColor=1a1a1a&color=E8956D)](https://portfolio-p2jh.vercel.app)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-1a1a1a?style=for-the-badge&logo=linkedin&labelColor=1a1a1a&color=1a1a1a&logoColor=7ABFBF)](https://linkedin.com/in/mohammadadnanshakil)&nbsp;
-[![Mail](https://img.shields.io/badge/EMAIL-1a1a1a?style=for-the-badge&logo=gmail&labelColor=1a1a1a&color=1a1a1a&logoColor=E8956D)](mailto:muhammedadnanshakil456@gmail.com)
-
-![](https://img.shields.io/badge/Open_to-2027_Internships_·_Remote_/_Bengaluru_/_Gulf-E8956D?style=flat-square&labelColor=1a1a1a&color=E8956D)
+![](https://img.shields.io/badge/Open_to-2027_Internships-E8956D?style=flat-square&labelColor=1a1a1a)&nbsp;
+![](https://img.shields.io/badge/Remote_·_Bengaluru_·_Gulf-2a4a4a?style=flat-square&labelColor=1a1a1a)
 
 </div>
 
-3rd-year CSE at Presidency University, Bengaluru. Shipped a production AWS voice-AI pipeline during my internship. Merged PR into [Cognee](https://github.com/topoteretes/cognee) (23k★). I build backend + ML systems end to end: model, API, database, deployment.
+<br/>
 
----
+<table>
+<tr>
+<td>
 
-### Experience
+**3rd-year CSE · Presidency University, Bengaluru**
 
-**Software Engineering Intern · Backend & AI Systems** · Dyslexia Reading Tutor AI · Remote · Jun – Aug 2026
+Shipped a production AWS voice-AI pipeline during my internship. Merged PR into [**Cognee**](https://github.com/topoteretes/cognee) (23k★). I build backend + ML systems end to end: model, API, database, deployment.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## <img src="https://img.shields.io/badge/01-Experience-E8956D?style=flat-square&labelColor=1a1a1a"/>
+
+<table>
+<tr>
+<td width="100%">
+
+**Software Engineering Intern · Backend & AI Systems**<br/>
+<sub>Dyslexia Reading Tutor AI · Remote · Jun – Aug 2026</sub>
+
+```
+HubSpot → API Gateway → AWS Lambda → ElevenLabs → DynamoDB → EventBridge → HubSpot CRM
+```
 
 - Evaluated 3 voice-AI architectures on latency, cost and production-readiness; selected and shipped ElevenLabs
-- Designed the serverless pipeline: HubSpot → API Gateway → AWS Lambda → ElevenLabs → DynamoDB → EventBridge → HubSpot CRM sync
 - Found that HubSpot workflows can't drive a telephony vendor directly; built the middleware orchestration layer to bridge them
-- Shipped 3 production Node.js Lambdas (call triggering, outcome polling, bi-directional CRM sync) within 3 weeks of joining
-<!-- TODO: add one measured number here, e.g. calls handled, end-to-end latency, or leads synced -->
+- Shipped 3 production Node.js Lambdas (call triggering, outcome polling, bi-directional CRM sync) **within 3 weeks of joining**
+<!-- TODO: add one measured number, e.g. calls handled, end-to-end latency, or leads synced -->
 
-`AWS Lambda` `API Gateway` `DynamoDB` `EventBridge` `ElevenLabs` `HubSpot` `Node.js`
+![](https://img.shields.io/badge/AWS_Lambda-1a1a1a?style=flat-square&logo=awslambda&logoColor=E8956D)
+![](https://img.shields.io/badge/API_Gateway-1a1a1a?style=flat-square&logo=amazonapigateway&logoColor=E8956D)
+![](https://img.shields.io/badge/DynamoDB-1a1a1a?style=flat-square&logo=amazondynamodb&logoColor=E8956D)
+![](https://img.shields.io/badge/EventBridge-1a1a1a?style=flat-square&logo=amazonaws&logoColor=E8956D)
+![](https://img.shields.io/badge/Node.js-1a1a1a?style=flat-square&logo=nodedotjs&logoColor=7ABFBF)
+![](https://img.shields.io/badge/ElevenLabs-1a1a1a?style=flat-square&logoColor=7ABFBF)
 
-**Open Source** · [PR #3507](https://github.com/topoteretes/cognee/pull/3507) merged into topoteretes/cognee (23k★): mem0 → Cognee migration
+</td>
+</tr>
+<tr>
+<td>
 
----
+**Open Source** · [PR #3507](https://github.com/topoteretes/cognee/pull/3507) merged into `topoteretes/cognee` (23k★): mem0 → Cognee migration
 
-### Featured Projects
+</td>
+</tr>
+</table>
 
-**[DeltaBox](https://delta-box.vercel.app)** · AI-powered F1 analytics platform
+<br/>
 
-Full-stack F1 platform: live standings, race calendar, AI race prediction, what-if simulation, race engineer chat. JWT + RBAC built from scratch.
+## <img src="https://img.shields.io/badge/02-Featured_Projects-7ABFBF?style=flat-square&labelColor=1a1a1a"/>
 
-- Blended XGBoost + Random Forest model: **MAE 2.272 · R² 0.623** on 1,900+ rows of real race data (Jolpica API)
-- Inference **2.5–13 ms** per prediction
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`Spring Boot` `PostgreSQL (Neon)` `XGBoost` `Random Forest` `Python` `React` `Tailwind` `JWT`
+### [DeltaBox](https://delta-box.vercel.app)
+<sub>AI-powered F1 analytics platform</sub>
 
----
+Live standings, race calendar, AI race prediction, what-if simulation, race engineer chat. JWT + RBAC built from scratch.
 
-**[DRISHTI](https://drishti-ai-ruddy.vercel.app)** · Explainable AI for diabetic retinopathy screening · `SIH 2026 · SIH26038 · MathWorks`
+![](https://img.shields.io/badge/MAE-2.272-E8956D?style=flat-square&labelColor=1a1a1a)
+![](https://img.shields.io/badge/R²-0.623-E8956D?style=flat-square&labelColor=1a1a1a)
+![](https://img.shields.io/badge/Inference-2.5–13_ms-7ABFBF?style=flat-square&labelColor=1a1a1a)
 
-Health worker uploads a fundus image → MATLAB quality check → EfficientNet-B4 grades DR severity → Grad-CAM highlights lesions → referral generated for doctor review. Offline-first PWA. Throughput of 480 patients/PHC/day modelled in Simulink.
+<sub>XGBoost + RF blend · 1,900+ rows of real race data</sub>
 
-- Targets (in progress): sensitivity >90%, specificity >85% for referable DR (Grade 2+)
-- Data: APTOS 2019 · IDRiD · DRIVE · Messidor-2
-<!-- TODO: replace targets with current validation sensitivity / specificity once measured -->
+`Spring Boot` `PostgreSQL` `XGBoost` `React` `JWT`
 
-`EfficientNet-B4` `Grad-CAM` `MATLAB` `Simulink` `FastAPI` `NeonDB` `React PWA`
+</td>
+<td width="50%" valign="top">
 
----
+### [DRISHTI](https://drishti-ai-ruddy.vercel.app)
+<sub>Explainable AI for diabetic retinopathy · SIH26038</sub>
 
-**[Cypher](https://cypher-navy.vercel.app)** · Autonomous 5-agent job intelligence system
+Fundus image → MATLAB quality check → EfficientNet-B4 grades severity → Grad-CAM highlights lesions → referral for doctor review. Offline-first PWA.
 
-Finds opportunities, researches founders, drafts outreach, tracks replies. Runs on a GitHub Actions cron with no server to maintain. Batched scoring cut Groq API calls by ~15×.
+![](https://img.shields.io/badge/Target_Sensitivity->90%25-2a4a4a?style=flat-square&labelColor=1a1a1a)
+![](https://img.shields.io/badge/Throughput-480_patients/PHC/day-7ABFBF?style=flat-square&labelColor=1a1a1a)
 
-`LangGraph` `FastAPI` `PostgreSQL` `Gmail API` `GitHub Actions` `Groq`
+<sub>Targets in progress · throughput modelled in Simulink</sub>
+<!-- TODO: replace target badge with current validation sensitivity / specificity -->
 
----
+`EfficientNet-B4` `Grad-CAM` `MATLAB` `FastAPI`
 
-**[Pitwall](https://pit-wall-lemon.vercel.app)** · Agentic RAG for F1 race intelligence
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-The agent checks whether retrieved context is sufficient before answering, and re-retrieves if not, instead of running a fixed pipeline. Evaluated with RAGAS.
-<!-- TODO: add RAGAS scores: faithfulness / answer relevance / context precision -->
+### [Cypher](https://cypher-navy.vercel.app)
+<sub>Autonomous 5-agent job intelligence system</sub>
 
-`LangGraph` `pgvector` `Groq` `RAGAS` `FastAPI` `React`
+Finds opportunities, researches founders, drafts outreach, tracks replies. Runs on a GitHub Actions cron with no server to maintain.
 
----
+![](https://img.shields.io/badge/Groq_API_calls-~15×_fewer-E8956D?style=flat-square&labelColor=1a1a1a)
+![](https://img.shields.io/badge/Agents-5-7ABFBF?style=flat-square&labelColor=1a1a1a)
 
-**More:** [Jurix](https://github.com/Mohammad-Adnan-Shakil/Jurix) (QLoRA fine-tuned LLM on Indian court judgements) · [AutoHire.AI](https://github.com/Mohammad-Adnan-Shakil/AutohireAI) (resume screened, scored and emailed in 44.3 s; team project, HackSprint MAHE 2026) · [FakeOut AI](https://github.com/FuncLexa/FakeOut-AI) (wav2vec2 voice deepfake detection; team project) · [bengaluru-commute-agent](https://github.com/Mohammad-Adnan-Shakil/bengaluru-commute-agent) (Google ADK multi-agent planner)
+<sub>Batched scoring instead of per-item calls</sub>
 
----
+`LangGraph` `FastAPI` `PostgreSQL` `GitHub Actions`
 
-### Stack
+</td>
+<td width="50%" valign="top">
 
-**Languages** · Java · Python · JavaScript
-**Backend** · Spring Boot · FastAPI · Node.js · AWS Lambda · API Gateway
-**ML / AI** · XGBoost · scikit-learn · PyTorch · Hugging Face (QLoRA / PEFT) · LangGraph
-**Data** · PostgreSQL · pgvector · DynamoDB
-**Frontend** · React · Tailwind
+### [Pitwall](https://pit-wall-lemon.vercel.app)
+<sub>Agentic RAG for F1 race intelligence</sub>
 
----
+The agent checks whether retrieved context is sufficient before answering and re-retrieves if it isn't, instead of running a fixed pipeline.
 
-### Recognition
+![](https://img.shields.io/badge/Evaluated_with-RAGAS-7ABFBF?style=flat-square&labelColor=1a1a1a)
+<!-- TODO: add RAGAS score badges: faithfulness / answer relevance / context precision -->
 
-- **Build with TRAE:** 5th place (CentSight AI, financial decision simulator)
-- **FusionX Hackathon 2026:** top score in first technical round (FakeOut AI)
-- **Smart India Hackathon 2026:** DRISHTI, SIH26038 (MathWorks)
+<sub>Retrieval-sufficiency loop over pgvector</sub>
+
+`LangGraph` `pgvector` `Groq` `FastAPI`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br/>
+
+| Project | What it is |
+|:---|:---|
+| [**Jurix**](https://github.com/Mohammad-Adnan-Shakil/Jurix) | QLoRA fine-tuned LLM on Indian court judgements, with an agentic RAG layer |
+| [**AutoHire.AI**](https://github.com/Mohammad-Adnan-Shakil/AutohireAI) | Resume screened, scored and emailed in **44.3 s**; rubric enforced in code. Team project, HackSprint MAHE 2026 |
+| [**FakeOut AI**](https://github.com/FuncLexa/FakeOut-AI) | Voice deepfake detection on wav2vec2 + spectral features; flags model disagreement as low-confidence. Team project |
+| [**bengaluru-commute-agent**](https://github.com/Mohammad-Adnan-Shakil/bengaluru-commute-agent) | Multi-agent commute planner on Google ADK |
+
+</details>
+
+<br/>
+
+## <img src="https://img.shields.io/badge/03-Stack-E8956D?style=flat-square&labelColor=1a1a1a"/>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,python,js,spring,fastapi,nodejs&theme=dark" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,aws,postgres,react,tailwind&theme=dark" />
+
+<br/><br/>
+
+![](https://img.shields.io/badge/XGBoost-1a1a1a?style=flat-square&logoColor=E8956D)
+![](https://img.shields.io/badge/Hugging_Face_·_QLoRA-1a1a1a?style=flat-square&logo=huggingface&logoColor=E8956D)
+![](https://img.shields.io/badge/LangGraph-1a1a1a?style=flat-square&logo=langchain&logoColor=7ABFBF)
+![](https://img.shields.io/badge/pgvector-1a1a1a?style=flat-square&logo=postgresql&logoColor=7ABFBF)
+![](https://img.shields.io/badge/DynamoDB-1a1a1a?style=flat-square&logo=amazondynamodb&logoColor=E8956D)
+
+</div>
+
+<br/>
+
+## <img src="https://img.shields.io/badge/04-Recognition-7ABFBF?style=flat-square&labelColor=1a1a1a"/>
+
+| | |
+|:---|:---|
+| **Build with TRAE** | 5th place · CentSight AI, financial decision simulator |
+| **FusionX Hackathon 2026** | Top score in first technical round · FakeOut AI |
+| **Smart India Hackathon 2026** | DRISHTI · SIH26038 · MathWorks |
+
+<br/>
+
+<div align="center">
+<sub>Bengaluru · <a href="https://portfolio-p2jh.vercel.app">portfolio-p2jh.vercel.app</a></sub>
+</div>
