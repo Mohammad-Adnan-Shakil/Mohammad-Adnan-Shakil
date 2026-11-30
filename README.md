@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Mohammad Adnan Shakil · Backend · ML Engineering · AI Systems"/>
+<img src="./assets/hero.gif" width="100%" alt="Rotating ASCII neural network running a forward pass, next to a terminal: whoami — Mohammad Adnan Shakil, backend + ML engineer"/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-1a1a1a?style=for-the-badge&logo=vercel&logoColor=E8956D)](https://portfolio-p2jh.vercel.app)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1a1a?style=for-the-badge&logo=linkedin&logoColor=7ABFBF)](https://linkedin.com/in/mohammadadnanshakil)&nbsp;
