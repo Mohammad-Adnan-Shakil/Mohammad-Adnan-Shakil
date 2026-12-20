@@ -36,21 +36,16 @@ Shipped a production AWS voice-AI pipeline during my internship. Merged PR into 
 <td width="100%">
 
 **Software Engineering Intern · Backend & AI Systems**<br/>
-<sub>Dyslexia Reading Tutor AI · Remote · Jun – Aug 2026</sub>
+<sub>EdTech AI startup · Remote · Jun – Sep 2026</sub>
 
-<img src="./pipeline.svg" width="100%" alt="HubSpot → API Gateway → AWS Lambda → ElevenLabs → DynamoDB → EventBridge → HubSpot CRM"/>
-
-- Evaluated 3 voice-AI architectures on latency, cost and production-readiness; selected and shipped ElevenLabs
-- Found that HubSpot workflows can't drive a telephony vendor directly; built the middleware orchestration layer to bridge them
-- Shipped 3 production Node.js Lambdas (call triggering, outcome polling, bi-directional CRM sync) **within 3 weeks of joining**
-<!-- TODO: add one measured number, e.g. calls handled, end-to-end latency, or leads synced -->
+- Evaluated 3 voice-AI architectures on latency, cost and production-readiness; selected and shipped the winning approach
+- Designed a serverless orchestration layer connecting the company's CRM to a third-party voice-AI provider, where no direct integration existed
+- Shipped and verified the full pipeline end to end on AWS **within 3 weeks of joining**
 
 ![](https://img.shields.io/badge/AWS_Lambda-1a1a1a?style=flat-square&logo=awslambda&logoColor=E8956D)
 ![](https://img.shields.io/badge/API_Gateway-1a1a1a?style=flat-square&logo=amazonapigateway&logoColor=E8956D)
 ![](https://img.shields.io/badge/DynamoDB-1a1a1a?style=flat-square&logo=amazondynamodb&logoColor=E8956D)
-![](https://img.shields.io/badge/EventBridge-1a1a1a?style=flat-square&logo=amazonaws&logoColor=E8956D)
 ![](https://img.shields.io/badge/Node.js-1a1a1a?style=flat-square&logo=nodedotjs&logoColor=7ABFBF)
-![](https://img.shields.io/badge/ElevenLabs-1a1a1a?style=flat-square&logoColor=7ABFBF)
 
 </td>
 </tr>
@@ -82,9 +77,9 @@ Live standings, race calendar, AI race prediction, what-if simulation, race engi
 ![](https://img.shields.io/badge/R²-0.623-E8956D?style=flat-square&labelColor=1a1a1a)
 ![](https://img.shields.io/badge/Inference-2.5–13_ms-7ABFBF?style=flat-square&labelColor=1a1a1a)
 
-<sub>XGBoost + RF blend · 1,900+ rows of real race data</sub>
+<sub>XGBoost + RF blend · 1,900+ rows of real race data · ML served as a separate Flask service</sub>
 
-`Spring Boot` `PostgreSQL` `XGBoost` `React` `JWT`
+`Spring Boot` `PostgreSQL` `XGBoost` `Flask` `React` `JWT`
 
 </td>
 <td width="50%" valign="top">
@@ -98,7 +93,7 @@ Fundus image → MATLAB quality check → EfficientNet-B4 grades severity → Gr
 ![](https://img.shields.io/badge/Throughput-480_patients/PHC/day-7ABFBF?style=flat-square&labelColor=1a1a1a)
 
 <sub>Targets in progress · throughput modelled in Simulink</sub>
-<!-- TODO: replace target badge with current validation sensitivity / specificity -->
+<!-- TODO: replace target badge with verified validation sensitivity / specificity -->
 
 `EfficientNet-B4` `Grad-CAM` `MATLAB` `FastAPI`
 
@@ -112,10 +107,10 @@ Fundus image → MATLAB quality check → EfficientNet-B4 grades severity → Gr
 
 Finds opportunities, researches founders, drafts outreach, tracks replies. Runs on a GitHub Actions cron with no server to maintain.
 
-![](https://img.shields.io/badge/Groq_API_calls-~15×_fewer-E8956D?style=flat-square&labelColor=1a1a1a)
 ![](https://img.shields.io/badge/Agents-5-7ABFBF?style=flat-square&labelColor=1a1a1a)
+![](https://img.shields.io/badge/Runs_on-Daily_cron-E8956D?style=flat-square&labelColor=1a1a1a)
 
-<sub>Batched scoring instead of per-item calls</sub>
+<sub>Batched scoring instead of per-item LLM calls</sub>
 
 `LangGraph` `FastAPI` `PostgreSQL` `GitHub Actions`
 
@@ -127,10 +122,10 @@ Finds opportunities, researches founders, drafts outreach, tracks replies. Runs 
 
 The agent checks whether retrieved context is sufficient before answering and re-retrieves if it isn't, instead of running a fixed pipeline.
 
-![](https://img.shields.io/badge/Evaluated_with-RAGAS-7ABFBF?style=flat-square&labelColor=1a1a1a)
-<!-- TODO: add RAGAS score badges: faithfulness / answer relevance / context precision -->
+![](https://img.shields.io/badge/Faithfulness-0.741→0.815-E8956D?style=flat-square&labelColor=1a1a1a)
+![](https://img.shields.io/badge/Context_Precision-0.731→0.812-7ABFBF?style=flat-square&labelColor=1a1a1a)
 
-<sub>Retrieval-sufficiency loop over pgvector</sub>
+<sub>RAGAS-evaluated · 85,930 chunks across 70 races · pgvector</sub>
 
 `LangGraph` `pgvector` `Groq` `FastAPI`
 
@@ -144,48 +139,10 @@ The agent checks whether retrieved context is sufficient before answering and re
 
 | Project | What it is |
 |:---|:---|
-| [**Jurix**](https://github.com/Mohammad-Adnan-Shakil/Jurix) | QLoRA fine-tuned LLM on Indian court judgements, with an agentic RAG layer |
+| [**Jurix**](https://github.com/Mohammad-Adnan-Shakil/Jurix) | Mistral 7B fine-tuned with QLoRA on 5,284 instruction pairs from Indian Supreme Court judgements, with an agentic RAG layer |
 | [**AutoHire.AI**](https://github.com/Mohammad-Adnan-Shakil/AutohireAI) | Resume screened, scored and emailed in **44.3 s**; rubric enforced in code. Team project, HackSprint MAHE 2026 |
 | [**FakeOut AI**](https://github.com/FuncLexa/FakeOut-AI) | Voice deepfake detection on wav2vec2 + spectral features; flags model disagreement as low-confidence. Team project |
 | [**bengaluru-commute-agent**](https://github.com/Mohammad-Adnan-Shakil/bengaluru-commute-agent) | Multi-agent commute planner on Google ADK |
+| [**commute-memory-agent**](https://github.com/Mohammad-Adnan-Shakil/commute-memory-agent) | Persistent agent memory with CockroachDB vector indexing + MCP. CockroachDB × AWS Hackathon |
 
 </details>
-
-<br/>
-
-<img src="./divider.svg" width="100%"/>
-
-## <img src="https://img.shields.io/badge/03-Stack-E8956D?style=flat-square&labelColor=1a1a1a"/>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,python,js,spring,fastapi,nodejs&theme=dark" /><br/><br/>
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,aws,postgres,react,tailwind&theme=dark" />
-
-<br/><br/>
-
-![](https://img.shields.io/badge/XGBoost-1a1a1a?style=flat-square&logoColor=E8956D)
-![](https://img.shields.io/badge/Hugging_Face_·_QLoRA-1a1a1a?style=flat-square&logo=huggingface&logoColor=E8956D)
-![](https://img.shields.io/badge/LangGraph-1a1a1a?style=flat-square&logo=langchain&logoColor=7ABFBF)
-![](https://img.shields.io/badge/pgvector-1a1a1a?style=flat-square&logo=postgresql&logoColor=7ABFBF)
-![](https://img.shields.io/badge/DynamoDB-1a1a1a?style=flat-square&logo=amazondynamodb&logoColor=E8956D)
-
-</div>
-
-<br/>
-
-<img src="./divider.svg" width="100%"/>
-
-## <img src="https://img.shields.io/badge/04-Recognition-7ABFBF?style=flat-square&labelColor=1a1a1a"/>
-
-| | |
-|:---|:---|
-| **Build with TRAE** | 5th place · CentSight AI, financial decision simulator |
-| **FusionX Hackathon 2026** | Top score in first technical round · FakeOut AI |
-| **Smart India Hackathon 2026** | DRISHTI · SIH26038 · MathWorks |
-
-<br/>
-
-<div align="center">
-<sub>Bengaluru · <a href="https://portfolio-p2jh.vercel.app">portfolio-p2jh.vercel.app</a></sub>
-</div>
